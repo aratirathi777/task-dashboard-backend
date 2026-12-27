@@ -42,3 +42,6 @@ proper JWT library — saying this clearly in an interview is a strength, not a 
 - "Har query ownerEmail se scoped hai, isliye dusre user ka task id guess karke bhi access nahi hota —
   404 milta hai."
 - "List API paginated hai aur page size cap kiya hai taaki koi ek request me poora table na kheench le."
+
+## Contributors
+- **Arati Rathi** ([@aratirathi777](https://github.com/aratirathi777)) — design, implementation and tests. Portfolio project, built to demonstrate production patterns from insurance and payments work.
